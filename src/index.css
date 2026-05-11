@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-alpha-blue: #3B82F6; /* Elegant Dark Blue */
+  --color-alpha-slate: #0F172A; /* Deep Background */
+  --color-alpha-panel: rgba(30, 41, 59, 0.7);
+  --color-slate-400: #94A3B8;
+  --color-slate-50: #F8FAFC;
+  
+  --color-ix-tech: #3B82F6; 
+  --color-ahadu-gold: #F59E0B;
+  --color-omega-pink: #EC4899;
+  --color-alpha-emerald: #10B981;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-alpha-slate text-slate-50 antialiased;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-alpha-panel backdrop-blur-xl border border-white/10;
+  }
+  .section-padding {
+    @apply py-24 px-10 max-w-7xl mx-auto;
+  }
+  .accent-blue { color: var(--color-ix-tech); }
+  .accent-gold { color: var(--color-ahadu-gold); }
+  .accent-pink { color: var(--color-omega-pink); }
+  .accent-emerald { color: var(--color-alpha-emerald); }
+}
